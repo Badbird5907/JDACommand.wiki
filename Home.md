@@ -1,5 +1,7 @@
 # JDACommand Wiki
 Welcome to the JDACommand Wiki!<br>
-Here, You will find examples/documentation on this library.
+Here, You will find examples/documentation on this library.<br>
+More wiki pages are coming soon!<br>
+If you would like to help, please open a pr
 ## Pages:
 [Getting Started](https://github.com/Badbird-5907/JDACommand/wiki/Getting-Started)
