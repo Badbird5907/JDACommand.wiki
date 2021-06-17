@@ -1,21 +1,18 @@
 # Getting Started:
 ## Add The Dependency:
-Jitpack: https://jitpack.io/#Badbird-5907/JDACommand/
 ### Maven:
 ```xml
-	<repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+<dependency>
+    <groupId>net.badbird5907</groupId>
+    <artifactId>JDACommand</artifactId>
+    <version>1.4.0-REL</version>
+</dependency>
 ```
-```xml
-	<dependency>
-	    <groupId>com.github.Badbird-5907</groupId>
-	    <artifactId>JDACommand</artifactId>
-	    <version>v1.1.1-STABLE</version>
-	</dependency>
+###Gradle
+```groovy
+dependencies{
+    implementation 'net.badbird5907:JDACommand:1.4.0-REL'
+}
 ```
 ### Classpath/jar
 1. Download the jar at https://github.com/Badbird-5907/JDACommand/releases/
