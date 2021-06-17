@@ -8,7 +8,7 @@
     <version>1.4.0-REL</version>
 </dependency>
 ```
-###Gradle
+### Gradle:
 ```groovy
 dependencies{
     implementation 'net.badbird5907:JDACommand:1.4.0-REL'
