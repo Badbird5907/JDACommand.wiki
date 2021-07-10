@@ -20,7 +20,7 @@ dependencies{
 ## Writing The Application
 This is a quick example bot that says "Hello World" when you send "!Hello":
 
-### Usage:
+# Usage:
 
 ## Recommended usage:
 ```java
