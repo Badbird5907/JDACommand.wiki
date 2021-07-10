@@ -14,3 +14,5 @@ The @Command annotation defines a command that the bot will listen to and respon
 | serverOwnerOnly | Boolean | No | Whether the command is server OWNER only | false | This will mark the command as server only |
 | adminOnly | Boolean | No | Whether the command is server ADMIN and ABOVE only | false | This will mark the command as server only |
 | disable | Boolean | No | Disable the command, especially useful if you're using auto-register commands. | false | N/A |
+| dmsOnly | Boolean | No | Makes the command only execute if the command is sent through private messages | false | Will not work in servers |
+| serverOnly | Boolean | No | Makes the command only execute if the command is sent in a server channel. | false | Will not work in private-messages |
