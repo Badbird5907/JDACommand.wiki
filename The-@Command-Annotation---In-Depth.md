@@ -10,7 +10,7 @@ The @Command annotation defines a command that the bot will listen to and respon
 | Description | String     | No | A brief description of what the command does    | Nothing       | N/A          |
 | Aliases     | String[]   | No | Any aliases for the command                     | {}            | N/A          |
 | Permission  | Permission[] | No | The permission required to execute the command  | {}            | JDACommand only checks the first permission defined. because you can't use enums in tables |
-| botOwnerOnly | Boolean | No | Whether the command is owner only  | false | See [Defining Bot Owners](https://github.com/Badbird-5907/JDACommand/wiki)|
+| botOwnerOnly | Boolean | No | Whether the command is owner only  | false | See [Defining Bot Owners](https://github.com/Badbird-5907/JDACommand/wiki) (WIP)|
 | serverOwnerOnly | Boolean | No | Whether the command is server OWNER only | false | This will mark the command as server only |
 | adminOnly | Boolean | No | Whether the command is server ADMIN and ABOVE only | false | This will mark the command as server only |
 | disable | Boolean | No | Disable the command, especially useful if you're using auto-register commands. | false | N/A |
