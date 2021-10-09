@@ -16,3 +16,4 @@ The @Command annotation defines a command that the bot will listen to and respon
 | disable | Boolean | No | Disable the command, especially useful if you're using auto-register commands. | false | N/A |
 | dmsOnly | Boolean | No | Makes the command only execute if the command is sent through private messages | false | Will not work in servers |
 | serverOnly | Boolean | No | Makes the command only execute if the command is sent in a server channel. | false | Will not work in private-messages |
+| cooldown | Integer | No | Sets a cooldown for the command | 0 | N/A |
