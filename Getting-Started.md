@@ -14,6 +14,28 @@ dependencies{
     implementation 'net.badbird5907:JDACommand:4.0.1-REL'
 }
 ```
+
+# Important
+To allow command argument names to work correctly, you need to pass `-parameters` to your compiler <br/>
+Maven:
+```xml
+<plugins>
+    <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>${maven-compiler-plugin.version}</version>
+        <configuration>
+            <parameters>true</parameters>
+        </configuration>
+    </plugin>
+</plugins>
+```
+Gradle:
+```groovy
+compileJava {
+    options.compilerArgs << '-parameters'
+}
+
 ### Classpath/jar
 1. Download the jar at https://github.com/Badbird5907/JDACommand/releases/
 2. Add the jar to your classpath
