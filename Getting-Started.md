@@ -35,6 +35,7 @@ Gradle:
 compileJava {
     options.compilerArgs << '-parameters'
 }
+```
 
 ### Classpath/jar
 1. Download the jar at https://github.com/Badbird5907/JDACommand/releases/
